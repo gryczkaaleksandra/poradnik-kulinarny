@@ -1,16 +1,26 @@
-# React + Vite
+# Kulinarny Asystent (Poradnik Kulinarny)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplikacja webowa napisana w React z wykorzystaniem Vite, pomagająca w wyborze codziennych posiłków na podstawie pory dnia (śniadanie, obiad, kolacja), preferowanego smaku (słony, słodki, ostry) oraz rodzaju kuchni (polska, włoska, chińska, amerykańska).
 
-Currently, two official plugins are available:
+## Linki
+- **Repozytorium GitHub:** https://github.com/gryczkaaleksandra/poradnik-kulinarny
+- **Opublikowana strona (GitHub Pages):** https://gryczkaaleksandra.github.io/poradnik-kulinarny/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Wykorzystane technologie
+- React 19 i JSX
+- JavaScript (ES6+)
+- HTML5 i CSS3 (RWD)
+- Node.js i npm
+- Vite
+- Git i GitHub
+- GitHub Actions (CI/CD) oraz GitHub Pages
 
-## React Compiler
+## Funkcjonalności
+- Wyszukiwanie przepisów według posiłku, smaku i kuchni
+- Losowanie propozycji posiłku (`useState`)
+- Zapisywanie i przeglądanie listy ulubionych przepisów (`useState` + `props`)
+- Responsywne rozwijane menu mobilne (hamburger menu)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Instrukcja uruchomienia lokalnego
+1. Zainstaluj zależności: `npm install`
+2. Uruchom projekt lokalnie: `npm run dev`
